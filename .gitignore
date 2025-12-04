@@ -1,0 +1,70 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+*.egg
+
+# C extensions
+*.so
+
+# Byte-compiled
+*.pyc
+*.pyo
+*.pyd
+
+# -----------------------------
+# Virtual Environments
+# -----------------------------
+venv/
+myenv/
+.env/
+.venv/
+
+# -----------------------------
+# Environment files / secrets
+# -----------------------------
+.env
+*.env
+
+# -----------------------------
+# Jupyter / pytest cache
+# -----------------------------
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+
+# -----------------------------
+# Log files
+# -----------------------------
+*.log
+
+# -----------------------------
+# IDE / Editors
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# OS Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------
+# Node / Frontend (if added later)
+# -----------------------------
+node_modules/
+dist/
+build/

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UEM Kolkata Chatbot</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="chat-header">
+      <h1>UEM Kolkata Enquiry Chatbot</h1>
+      <p>Welcome! How can I assist you today?</p>
+    </div>
+    <div class="chat-container">
+      <div id="chat-display" class="chat-display"></div>
+      <div class="chat-input">
+        <input
+          type="text"
+          id="user-input"
+          class="user-input"
+          placeholder="Type or speak your query..."
+        />
+        <button onclick="startVoiceInput()" class="voice-button">🎤</button>
+        <button onclick="sendQuery()" class="send-button">Send</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
