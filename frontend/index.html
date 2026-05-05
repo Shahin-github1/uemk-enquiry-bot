@@ -4,28 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UEM Kolkata Chatbot</title>
+    <!-- Add Modern Font -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="chat-header">
-      <h1>UEM Kolkata Enquiry Chatbot</h1>
-      <p>Welcome! How can I assist you today?</p>
-    </div>
-    <div class="chat-container">
-      <div id="chat-display" class="chat-display"></div>
-      <div class="chat-input">
-        <input
-          type="text"
-          id="user-input"
-          class="user-input"
-          placeholder="Type or speak your query..."
-        />
-        <button onclick="startVoiceInput()" class="voice-button">🎤</button>
-        <button onclick="sendQuery()" class="send-button">Send</button>
+    <div class="chat-wrapper">
+      <div class="chat-header">
+        <div class="header-titles">
+          <h1>UEMK Enquiry Bot</h1>
+          <p>Welcome! How can I assist you today?</p>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+          🌓
+        </button>
+      </div>
+      <div class="chat-container">
+        <div id="chat-display" class="chat-display"></div>
+        <div class="chat-input-area">
+          <input
+            type="text"
+            id="user-input"
+            class="user-input"
+            placeholder="Type your query..."
+          />
+          <button onclick="startVoiceInput()" class="icon-button voice-button" aria-label="Voice Input">🎤</button>
+          <button onclick="sendQuery()" class="send-button">Send</button>
+        </div>
       </div>
     </div>
     <script src="script.js"></script>

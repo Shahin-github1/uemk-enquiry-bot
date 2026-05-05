@@ -1,3 +1,27 @@
+// Theme Toggle Logic
+const themeToggleBtn = document.getElementById('theme-toggle');
+const body = document.body;
+
+// Check local storage for theme preference
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme === 'dark') {
+    body.classList.add('dark-mode');
+    themeToggleBtn.textContent = '☀️';
+} else {
+    themeToggleBtn.textContent = '🌙';
+}
+
+themeToggleBtn.addEventListener('click', () => {
+    body.classList.toggle('dark-mode');
+    if (body.classList.contains('dark-mode')) {
+        localStorage.setItem('theme', 'dark');
+        themeToggleBtn.textContent = '☀️';
+    } else {
+        localStorage.setItem('theme', 'light');
+        themeToggleBtn.textContent = '🌙';
+    }
+});
+
 // Add event listener to the input field
 document.getElementById("user-input").addEventListener("keypress", function(event) {
     if (event.key === "Enter") {
@@ -102,9 +126,12 @@ function speak(text) {
 function displayMessage(message, sender) {
     const chatDisplay = document.getElementById('chat-display');
     const messageElement = document.createElement('div');
-    const timestamp = new Date().toLocaleTimeString();
+    const timestamp = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
     messageElement.className = sender === 'user' ? 'user-message' : 'chatbot-message';
     messageElement.textContent = `[${timestamp}] ${message}`;
     chatDisplay.appendChild(messageElement);
+    
+    // Auto-scroll to bottom
+    chatDisplay.scrollTop = chatDisplay.scrollHeight;
 }
 
